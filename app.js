@@ -12,18 +12,18 @@ function clickHold(){
     if(BMI < 18.5){
         BMIStatus = "(underweight)"
     }
-    if(BMI < 24.99){
+    else if(BMI < 24.99){
         BMIStatus = "(normal weight)"
     }
-    if(BMI < 29.99){
+    else if(BMI < 29.99){
         BMIStatus = "(slightly overweight)"
     }
     else{
         BMIStatus = "(overweight)"
     }
-    outputField.innerHTML = `Your BMI is: ${BMI} ${BMIStatus}`
+    outputField.innerHTML = `Your BMI is: ${BMI} ${BMIStatus}.`
 
     const historyListItem = document.createElement("li")
-    historyListItem.innerHTML = `Your BMI is: ${BMI} ${BMIStatus} weight: ${weightInput.value} kg height: ${heightInput.value} cm`
+    historyListItem.innerHTML = `Your BMI is: ${BMI} ${BMIStatus}. weight: ${weightInput.value} kg, height: ${heightInput.value} cm`
     historyList.appendChild(historyListItem)
 }
